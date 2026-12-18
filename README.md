@@ -12,6 +12,7 @@ ZIP 파일의 압축을 모두 푼 뒤 폴더 안에서 실행 파일을 열어 
 | Aura AI v0.5.0 | [ZIP 다운로드 · 3.7 MB](https://github.com/F990bum/CEC2026/releases/download/windows/CEC2026_AuraAI.zip) | `Start AURA.cmd` |
 | SHIN KICK | [ZIP 다운로드 · 39.4 MB](https://github.com/F990bum/CEC2026/releases/download/windows/CEC2026_ShinKick.zip) | `SHIN KICK.exe` |
 | PHOBIA: RTR | [ZIP 다운로드 · 63.1 MB](https://github.com/F990bum/CEC2026/releases/download/windows/CEC2026_PhobiaRTR.zip) | `PHOBIA RTR.exe` |
+| Two In Pot | [ZIP 다운로드 · 52.2 MB](https://github.com/F990bum/CEC2026/releases/download/windows/CEC2026_TwoInPot.zip) | `TwoInPot.exe` |
 
 ### Aura AI 실행 안내
 
